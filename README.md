@@ -1,3 +1,5 @@
+> **Consolidated Repository Notice:** `zoe-frontier-cinema` is now maintained inside [**Zoe**](https://github.com/Nicholas-Michael-Kloster/Zoe/tree/main/companions/zoe-frontier-cinema).
+
 # zoe-frontier-cinema
 
 ![](https://komarev.com/ghpvc/?username=Ablation-Tool&color=grey)
